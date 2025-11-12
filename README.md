@@ -1,36 +1,127 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Lunaris Dashboard
+
+A modern Mars rover operations dashboard built with Next.js, React, TypeScript, and Tailwind CSS v4.
+
+## Features
+
+- **Modern Stack**: Built with Next.js 16, React 19, and TypeScript
+- **Tailwind CSS v4**: Latest version with CSS variables and modern design system
+- **Responsive Design**: Fully responsive layout that works on all screen sizes
+- **Dark Mode Support**: Automatic dark mode support using CSS variables
+- **Custom Fonts**: JetBrains Mono and Geist fonts via Google Fonts
+- **Material Symbols**: Rounded icon font for consistent iconography
+
+## Tech Stack
+
+- **Framework**: Next.js 16.0.1
+- **UI Library**: React 19.2.0
+- **Language**: TypeScript 5
+- **Styling**: Tailwind CSS v4
+- **Fonts**: JetBrains Mono, Geist, Material Symbols Rounded
+
+## Project Structure
+
+```
+lunaris-dashboard/
+├── app/
+│   ├── globals.css         # Global styles and CSS variables
+│   ├── layout.tsx          # Root layout with font configuration
+│   └── page.tsx            # Main dashboard page
+├── components/
+│   ├── Sidebar.tsx         # Navigation sidebar component
+│   ├── StatTile.tsx        # Statistics tile component
+│   └── RoversTable.tsx     # Rovers data table component
+├── public/                 # Static assets
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── postcss.config.mjs
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 20 or higher
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd lunaris-dashboard
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Design System
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The dashboard uses a comprehensive design system with CSS variables for consistent theming:
 
-## Deploy on Vercel
+### Color Variables
+- Primary: `#FF8400` (Orange)
+- Background: `#111111` (Dark) / `#F2F3F0` (Light)
+- Foreground: `#FFFFFF` (Dark) / `#111111` (Light)
+- Border: `#2E2E2E` (Dark) / `#CBCCC9` (Light)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Typography
+- Primary Font: JetBrains Mono (for headings and data)
+- Secondary Font: Geist (for body text)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Icons
+- Material Symbols Rounded (weight: 100)
+
+## Components
+
+### Sidebar
+Navigation component with:
+- Logo and branding
+- Operations section (Dashboard, Missions, Fleet status)
+- Management section (Rentals, Billing, Settings)
+- User account info
+
+### StatTile
+Reusable statistics card displaying:
+- Title
+- Value
+- Change indicator with color coding
+
+### RoversTable
+Data table showing:
+- Rover ID
+- Status badge
+- Location
+- Mission
+- Action button
+
+## Browser Support
+
+- Chrome/Edge (latest)
+- Firefox (latest)
+- Safari (latest)
+
+## License
+
+MIT
+
+## Author
+
+Built with Cursor AI and Next.js
